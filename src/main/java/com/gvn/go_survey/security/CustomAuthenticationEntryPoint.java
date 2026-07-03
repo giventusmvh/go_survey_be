@@ -1,7 +1,7 @@
 package com.gvn.go_survey.security;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.gvn.go_survey.common.ErrorResponse;
+import com.gvn.go_survey.dto.response.ErrorResponse;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;

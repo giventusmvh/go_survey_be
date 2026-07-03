@@ -1,6 +1,6 @@
 package com.gvn.go_survey.security;
 
-import com.gvn.go_survey.user.CustomUserDetailsService;
+import com.gvn.go_survey.service.impl.CustomUserDetailsService;
 import io.jsonwebtoken.JwtException;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

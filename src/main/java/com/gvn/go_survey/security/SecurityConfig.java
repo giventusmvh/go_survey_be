@@ -35,7 +35,7 @@ public class SecurityConfig {
 
     @Bean
     public DaoAuthenticationProvider authenticationProvider(
-            com.gvn.go_survey.user.CustomUserDetailsService userDetailsService, PasswordEncoder passwordEncoder) {
+            com.gvn.go_survey.service.impl.CustomUserDetailsService userDetailsService, PasswordEncoder passwordEncoder) {
         DaoAuthenticationProvider provider = new DaoAuthenticationProvider(userDetailsService);
         provider.setPasswordEncoder(passwordEncoder);
         return provider;
